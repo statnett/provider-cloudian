@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.3.36](https://github.com/statnett/provider-cloudian/compare/v0.3.35...v0.3.36) (2026-11-30)
+
+
+### Bug Fixes
+
+* **deps:** update kubernetes go packages to v0.37.3 ([#556](https://github.com/statnett/provider-cloudian/issues/556)) ([8819267](https://github.com/statnett/provider-cloudian/commit/881926731aeb55bcb748025979146a9e57b3d3c2))
+* **deps:** update module github.com/crossplane/crossplane-runtime/v2 to v2.5.0 ([#553](https://github.com/statnett/provider-cloudian/issues/553)) ([8289315](https://github.com/statnett/provider-cloudian/commit/8289315ba0283a0afddf8c2e45e769a24fd44838))
+* **deps:** update module github.com/crossplane/crossplane/apis/v2 to v2.5.0 ([#554](https://github.com/statnett/provider-cloudian/issues/554)) ([0e0b835](https://github.com/statnett/provider-cloudian/commit/0e0b835d72dbb170f399f5ad07e813b0c196a71a))
+
 ## [0.3.35](https://github.com/statnett/provider-cloudian/compare/v0.3.34...v0.3.35) (2026-11-23)
 
 
