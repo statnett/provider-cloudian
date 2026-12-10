@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.3.37](https://github.com/statnett/provider-cloudian/compare/v0.3.36...v0.3.37) (2026-12-10)
+
+
+### Bug Fixes
+
+* **deps:** update k8s.io/utils digest to 229abab ([#561](https://github.com/statnett/provider-cloudian/issues/561)) ([c19b240](https://github.com/statnett/provider-cloudian/commit/c19b24082f607923595e81e9cfb63ca10353fcc0))
+* **deps:** update module google.golang.org/grpc to v1.85.1 ([#565](https://github.com/statnett/provider-cloudian/issues/565)) ([3499966](https://github.com/statnett/provider-cloudian/commit/3499966a7fc06ea99b19b19da32c7340dcd77da0))
+
 ## [0.3.36](https://github.com/statnett/provider-cloudian/compare/v0.3.35...v0.3.36) (2026-11-30)
 
 
