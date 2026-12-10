@@ -35,7 +35,9 @@ func TestGetGroup(t *testing.T) {
 		Active:  true,
 	}
 	cloudianClient, testServer := mockBy(func(w http.ResponseWriter, r *http.Request) {
-		json.NewEncoder(w).Encode(toInternal(expected))
+		if err := json.NewEncoder(w).Encode(toInternal(expected)); err != nil {
+			panic(err)
+		}
 	})
 	defer testServer.Close()
 
@@ -64,7 +66,9 @@ func TestGetGroupNotFound(t *testing.T) {
 func TestCreateCredentials(t *testing.T) {
 	expected := SecurityInfo{AccessKey: "123", SecretKey: "abc"}
 	cloudianClient, testServer := mockBy(func(w http.ResponseWriter, r *http.Request) {
-		json.NewEncoder(w).Encode(expected)
+		if err := json.NewEncoder(w).Encode(expected); err != nil {
+			panic(err)
+		}
 	})
 	defer testServer.Close()
 
@@ -80,7 +84,9 @@ func TestCreateCredentials(t *testing.T) {
 func TestGetUserCredentials(t *testing.T) {
 	expected := SecurityInfo{AccessKey: "123", SecretKey: "abc"}
 	cloudianClient, testServer := mockBy(func(w http.ResponseWriter, r *http.Request) {
-		json.NewEncoder(w).Encode(expected)
+		if err := json.NewEncoder(w).Encode(expected); err != nil {
+			panic(err)
+		}
 	})
 	defer testServer.Close()
 
@@ -99,7 +105,9 @@ func TestListUserCredentials(t *testing.T) {
 		{AccessKey: "456", SecretKey: "def"},
 	}
 	cloudianClient, testServer := mockBy(func(w http.ResponseWriter, r *http.Request) {
-		json.NewEncoder(w).Encode(expected)
+		if err := json.NewEncoder(w).Encode(expected); err != nil {
+			panic(err)
+		}
 	})
 	defer testServer.Close()
 
@@ -136,7 +144,9 @@ func TestListUsers(t *testing.T) {
 		if end > len(expected) {
 			end = len(expected)
 		}
-		json.NewEncoder(w).Encode(expected[index:end])
+		if err := json.NewEncoder(w).Encode(expected[index:end]); err != nil {
+			panic(err)
+		}
 	})
 	defer testServer.Close()
 
@@ -172,7 +182,9 @@ func TestClient_GetUser(t *testing.T) {
 		if statusCode == http.StatusOK {
 			for _, tt := range tests {
 				if tt.user.UserID == userId {
-					json.NewEncoder(w).Encode(tt.user)
+					if err := json.NewEncoder(w).Encode(tt.user); err != nil {
+						panic(err)
+					}
 					break
 				}
 			}
