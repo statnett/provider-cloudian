@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.38](https://github.com/statnett/provider-cloudian/compare/v0.3.37...v0.3.38) (2026-12-15)
+
+
+### Bug Fixes
+
+* **deps:** update module google.golang.org/grpc to v1.86.0 ([#572](https://github.com/statnett/provider-cloudian/issues/572)) ([b4f5a36](https://github.com/statnett/provider-cloudian/commit/b4f5a365f8b73c171a04a27e7b59b7a3a5fd23fa))
+
 ## [0.3.37](https://github.com/statnett/provider-cloudian/compare/v0.3.36...v0.3.37) (2026-12-10)
 
 
