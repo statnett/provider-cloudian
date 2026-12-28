@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.39](https://github.com/statnett/provider-cloudian/compare/v0.3.38...v0.3.39) (2026-12-28)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/crossplane/crossplane-runtime/v2 to v2.5.1 ([#580](https://github.com/statnett/provider-cloudian/issues/580)) ([9b090c0](https://github.com/statnett/provider-cloudian/commit/9b090c06c33f2a87f015e172dd23df3fd88ca11d))
+
 ## [0.3.38](https://github.com/statnett/provider-cloudian/compare/v0.3.37...v0.3.38) (2026-12-15)
 
 
